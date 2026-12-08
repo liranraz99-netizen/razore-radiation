@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://radiation.razore.co.il/sitemap.xml
