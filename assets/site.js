@@ -3,9 +3,10 @@
   if(t&&n){t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});}
   // הודעת עוגיות: אין כרגע עוגיות מעקב באתר. שומרים רק את הסגירה בדפדפן.
   var c=document.getElementById('cookie');
-  try{ if(c&&!localStorage.getItem('cookieNoticeSeen')){c.classList.add('show');} }catch(e){ if(c)c.classList.add('show'); }
+  // TODO בייצור: לשמור את הסגירה בעוגייה פונקציונלית. בתצוגה המקדימה ההודעה נסגרת לעמוד הנוכחי בלבד.
+  if(c){c.classList.add('show');}
   var cb=document.getElementById('cookie-ok');
-  if(cb){cb.addEventListener('click',function(){c.classList.remove('show');try{localStorage.setItem('cookieNoticeSeen','1');}catch(e){}});}
+  if(cb){cb.addEventListener('click',function(){c.classList.remove('show');});}
   // TODO backend: טופס הפנייה עדיין לא נשלח לשרת. מציגים מצב הצלחה בלבד.
   document.querySelectorAll('form[data-lead]').forEach(function(f){
     f.addEventListener('submit',function(e){
