@@ -233,3 +233,8 @@ table caption{caption-side:top;text-align:start;font-weight:600;padding:.7rem 1r
 th,td{text-align:start}
 .content h2{scroll-margin-top:90px}
 .card svg{margin-block:.6rem}
+@media (max-width:860px){.header-cta{display:none}}
+.layout>*{min-width:0}
+svg{direction:ltr}
+.callbar .btn-ghost{color:#fff;border-color:#fff}
+.table-wrap table{min-width:640px}.figure{overflow-x:auto}.figure svg{min-width:520px}
