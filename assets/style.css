@@ -1,9 +1,9 @@
 /* קבוצת רזאור · ויטל הררי — אתר סקר קרינה. מערכת צבעים משותפת + צבע תחום (קרינה) */
 :root{
-  --surface:#F7F6F2; --surface-2:#EFEDE6; --card:#FFFFFF; --ink:#1D2421; --muted:#4F5955; --line:#DAD6CB;
-  --brand:#1E4E5C; --brand-700:#163B46; --brand-50:#E6EFF1; --accent:#E07A2E; --accent-50:#FBEBDD; --accent-ink:#8A3F0B;
+  --surface:#F5F6F1; --surface-2:#EEF2F7; --card:#FFFFFF; --ink:#1D2421; --muted:#4F5955; --line:#DAD6CB;
+  --brand:#18214B; --brand-700:#0A192E; --brand-50:#E9ECF4; --teal:#1FA8A0; --teal-50:#E3F4F3; --accent:#E07A2E; --accent-50:#FBEBDD; --accent-ink:#8A3F0B;
   --radius:14px; --shadow:0 1px 2px rgba(29,36,33,.06),0 8px 24px rgba(29,36,33,.06);
-  --font-body:"Heebo",system-ui,Arial,sans-serif; --font-display:"Rubik","Heebo",system-ui,sans-serif;
+  --font-body:"Heebo",system-ui,Arial,sans-serif; --font-display:"Heebo",system-ui,sans-serif;
   --text-xs:clamp(.78rem,.75rem + .15vw,.86rem); --text-sm:clamp(.9rem,.86rem + .2vw,.98rem); --text-base:clamp(1rem,.96rem + .2vw,1.08rem);
   --text-lg:clamp(1.15rem,1.05rem + .4vw,1.35rem); --text-xl:clamp(1.45rem,1.2rem + 1vw,2.1rem); --text-2xl:clamp(1.9rem,1.4rem + 2.2vw,3.1rem);
   --wrap:1180px; --sec:clamp(3rem,7vw,6rem);
@@ -26,7 +26,7 @@ li{margin-bottom:.35em}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* group bar */
-.groupbar{background:var(--ink);color:#E9E6DD;font-size:var(--text-xs)}
+.groupbar{background:#18214B;color:#E9E6DD;font-size:var(--text-xs)}
 .groupbar .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;min-height:36px;flex-wrap:wrap}
 .groupbar strong{font-weight:600;letter-spacing:.01em}
 .groupbar nav{display:flex;gap:.9rem;flex-wrap:wrap}
@@ -199,7 +199,7 @@ textarea{min-height:120px}
 @media (max-width:760px){.cta-band{grid-template-columns:1fr}}
 
 /* footer */
-.site-footer{background:var(--ink);color:#CFCAC0;padding-block:3rem 1.5rem;font-size:var(--text-sm);margin-top:var(--sec)}
+.site-footer{background:#0A192E;color:#CFCAC0;padding-block:3rem 1.5rem;font-size:var(--text-sm);margin-top:var(--sec)}
 .site-footer a{color:#F1EDE4}
 .site-footer h2{color:#fff;font-size:1rem}
 .site-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
@@ -248,3 +248,26 @@ svg{direction:ltr}
 .xp-mini .xp-ico{width:20px;height:20px}
 @media (max-width:640px){.xp{grid-template-columns:1fr}.xp-ico{width:40px;height:40px}}
 .aside-cta a:not(.btn){color:#FFD3B0}.aside-cta .btn-ghost{color:#fff;border-color:#fff}.aside-cta ul{padding-inline-start:1.1rem}
+
+/* brand update */
+h1,h2{font-weight:800}
+.brand img{height:44px;width:auto}
+.brand-field{border-inline-start:2px solid var(--teal);padding-inline-start:.6rem;font-size:1rem;color:var(--brand)}
+.kicker{background:var(--teal-50);color:#0E5F5A}
+.page-hero{background:linear-gradient(180deg,var(--teal-50),var(--surface))}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,var(--teal-50),transparent 60%)}
+.steps li::before{background:var(--teal);color:#0A192E}
+.strip360{background:#fff;border-top:4px solid var(--teal);padding-block:2.2rem}
+.strip360 h2{text-align:center;font-size:var(--text-lg);color:var(--brand);margin-bottom:1.2rem}
+.fields{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;grid-template-columns:repeat(8,1fr);gap:.6rem}
+.fields .fa{display:flex;flex-direction:column;align-items:center;gap:.4rem;text-align:center;text-decoration:none;color:var(--brand);font-size:var(--text-xs);font-weight:600;padding:.6rem .3rem;border-radius:12px}
+.fields svg{width:40px;height:40px;color:var(--teal);background:var(--teal-50);border-radius:50%;padding:7px}
+.fields .cur .fa{background:var(--teal-50);outline:2px solid var(--teal)}
+.fields .cur svg{background:var(--teal);color:#fff}
+.strip360 .combined{display:block;margin-inline:auto;height:56px;width:auto}
+.site-footer img{height:46px;width:auto;margin-bottom:.8rem}
+.site-footer{margin-top:0}
+@media (max-width:900px){.fields{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:420px){.fields{grid-template-columns:repeat(2,1fr)}.strip360 .combined{height:40px}}
+.figure img{width:100%;height:auto;border-radius:10px;background:#fff}
+.groupbar nav span{color:#E9E6DD}
