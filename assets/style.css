@@ -1,3 +1,9 @@
+/* self-hosted Heebo (OFL) */
+@font-face{font-family:'Heebo';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/heebo-400.woff2) format('woff2')}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/heebo-500.woff2) format('woff2')}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/heebo-600.woff2) format('woff2')}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/heebo-700.woff2) format('woff2')}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/heebo-800.woff2) format('woff2')}
 /* קבוצת רזאור · ויטל הררי — אתר סקר קרינה. מערכת צבעים משותפת + צבע תחום (קרינה) */
 :root{
   --surface:#F5F6F1; --surface-2:#EEF2F7; --card:#FFFFFF; --ink:#1D2421; --muted:#4F5955; --line:#DAD6CB;
@@ -271,3 +277,16 @@ h1,h2{font-weight:800}
 @media (max-width:420px){.fields{grid-template-columns:repeat(2,1fr)}.strip360 .combined{height:40px}}
 .figure img{width:100%;height:auto;border-radius:10px;background:#fff}
 .groupbar nav span{color:#E9E6DD}
+
+
+/* legal identity block (compliance patch) */
+.legal-id{border-top:1px solid rgba(255,255,255,.28);margin-top:1.4rem;padding-top:1rem;font-size:.92rem;line-height:1.7;color:inherit}
+.legal-id p{margin:.1rem 0;color:inherit}
+.legal-id a{color:inherit;text-decoration:underline}
+.legal-id a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.consent{display:flex;gap:.6rem;align-items:flex-start;margin:.8rem 0;line-height:1.55}
+.consent input{margin-top:.3rem;flex:none;width:1.15rem;height:1.15rem}
+.consent label{display:inline;font-weight:400}
+.legal-page h2{margin-top:1.6em}
+.legal-page table{border-collapse:collapse;width:100%;margin:1rem 0}
+.legal-page th,.legal-page td{border:1px solid #c9ccc6;padding:.55rem .7rem;text-align:start;vertical-align:top}
