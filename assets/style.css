@@ -336,6 +336,10 @@ h1,h2{font-weight:800}
 @media (max-width:640px){html body .cookie{bottom:var(--qa-fab-h,0px)!important;padding:.35rem .6rem!important;font-size:.72rem!important;max-height:none!important;inset-inline:0!important;border-radius:0!important;margin:0!important;max-width:none!important}
 html body .cookie .btn,html body .cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important}}
 
+
+/* media embeds */
+.media-old video{width:100%;height:auto;border-radius:10px;background:#0A1628}.media-old .figure{overflow:visible}.media-old .card img{display:block;margin-bottom:.6rem}
+
 /* lseo:start – שכבת SEO מקומי */
 :root{--lseo-accent:#18214B;--lseo-ink:#1D2421;--lseo-muted:#4F5955;--lseo-tint:#EEF2F7;--lseo-line:#d5dbd6}
 a[href^="tel:"]{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
@@ -413,6 +417,3 @@ body{padding-bottom:72px}}
 .cookie .btn,.cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important;flex:none;white-space:nowrap}}
 .page-hero .wrap>.crumbs,.page-hero .wrap>.hero-grid{grid-column:1/-1}
 /* lseo:end */
-
-/* media embeds */
-.media-old video{width:100%;height:auto;border-radius:10px;background:#0A1628}.media-old .figure{overflow:visible}.media-old .card img{display:block;margin-bottom:.6rem}
