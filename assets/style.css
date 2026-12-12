@@ -323,6 +323,19 @@ h1,h2{font-weight:800}
 .qa-small a{color:inherit}
 @media (max-width:640px){.cookie{font-size:.8rem;padding:.6rem .8rem;inset-inline:.6rem}.cookie p{margin:0 0 .45rem}.cookie .btn,.cookie button{padding:.45rem .9rem;min-height:40px}.qa-card{padding:1.1rem}}
 
+
+/* qa:cookie-strip */
+@media (max-width:640px){
+.cookie{inset-inline:0!important;bottom:var(--qa-fab-h,0px)!important;max-width:none!important;margin:0!important;border-radius:0!important;border-inline:0!important;padding:.35rem .6rem!important;font-size:.72rem!important;line-height:1.35!important;box-shadow:0 -2px 10px rgba(0,0,0,.18)!important}
+.cookie.show{display:flex!important;align-items:center;gap:.5rem;flex-wrap:nowrap}
+.cookie p{margin:0!important;flex:1 1 auto}
+.cookie .cta-row{margin:0!important;display:flex;gap:.3rem;flex:none}
+.cookie .btn,.cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important;flex:none;white-space:nowrap}
+}
+/* qa:cookie-strip-2 (גובר על כללים מאוחרים) */
+@media (max-width:640px){html body .cookie{bottom:var(--qa-fab-h,0px)!important;padding:.35rem .6rem!important;font-size:.72rem!important;max-height:none!important;inset-inline:0!important;border-radius:0!important;margin:0!important;max-width:none!important}
+html body .cookie .btn,html body .cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important}}
+
 /* lseo:start – שכבת SEO מקומי */
 :root{--lseo-accent:#18214B;--lseo-ink:#1D2421;--lseo-muted:#4F5955;--lseo-tint:#EEF2F7;--lseo-line:#d5dbd6}
 a[href^="tel:"]{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
@@ -393,18 +406,10 @@ a.lseo-card:hover,a.lseo-card:focus-visible{border-color:var(--lseo-accent);box-
 .lseo-fab>a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:46px;border-radius:10px;font-weight:700;text-decoration:none;white-space:nowrap;position:static!important;box-shadow:none!important;margin:0!important;inset:auto!important}
 .lseo-fab .lseo-fab-lead{background:#fff;color:#1a1a1a;border:2px solid currentColor}
 .lseo-fab .lseo-fab-call{background:#1a1a1a;color:#fff}
-body{padding-bottom:72px}.cookie,.cookie-banner,.cookiebar{bottom:76px!important}}
+body{padding-bottom:72px}}
+.lseo-trustline{margin:.75rem 0 0;font-size:.92rem;font-weight:600;opacity:.9}
+@media (max-width:760px){.cookie{inset-inline:0!important;bottom:var(--qa-fab-h,0px)!important;max-width:none!important;margin:0!important;border-radius:0!important;padding:.35rem .6rem!important;font-size:.72rem!important;line-height:1.35!important;box-shadow:0 -2px 10px rgba(0,0,0,.18)!important}
+.cookie.show{display:flex!important;align-items:center;gap:.5rem;flex-wrap:nowrap}.cookie p{margin:0!important;flex:1 1 auto}.cookie>div{display:flex!important;flex-direction:row!important;gap:.35rem;flex:none;margin:0!important}
+.cookie .btn,.cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important;flex:none;white-space:nowrap}}
 .page-hero .wrap>.crumbs,.page-hero .wrap>.hero-grid{grid-column:1/-1}
 /* lseo:end */
-
-/* qa:cookie-strip */
-@media (max-width:640px){
-.cookie{inset-inline:0!important;bottom:var(--qa-fab-h,0px)!important;max-width:none!important;margin:0!important;border-radius:0!important;border-inline:0!important;padding:.35rem .6rem!important;font-size:.72rem!important;line-height:1.35!important;box-shadow:0 -2px 10px rgba(0,0,0,.18)!important}
-.cookie.show{display:flex!important;align-items:center;gap:.5rem;flex-wrap:nowrap}
-.cookie p{margin:0!important;flex:1 1 auto}
-.cookie .cta-row{margin:0!important;display:flex;gap:.3rem;flex:none}
-.cookie .btn,.cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important;flex:none;white-space:nowrap}
-}
-/* qa:cookie-strip-2 (גובר על כללים מאוחרים) */
-@media (max-width:640px){html body .cookie{bottom:var(--qa-fab-h,0px)!important;padding:.35rem .6rem!important;font-size:.72rem!important;max-height:none!important;inset-inline:0!important;border-radius:0!important;margin:0!important;max-width:none!important}
-html body .cookie .btn,html body .cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important}}
